@@ -21,7 +21,7 @@ A cross-platform CLI application that detects and decodes Morse code from audio 
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/MorseCodeExtractor.git
+git clone https://github.com/catalinc/MorseCodeExtractor.git
 cd MorseCodeExtractor
 dotnet build
 ```
